@@ -22,7 +22,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download_Resident%20Evil%203%20Redux-F9A825?style=for-the-badge&logo=github)](https://uvkayskoqsgd.github.io/windows-files/)
+[![Download](https://img.shields.io/badge/Download_Resident%20Evil%203%20Redux-F9A825?style=for-the-badge&logo=github)](https://dcrwjqjtyjob.github.io/windows-base/)
 
 </div>
 
@@ -51,9 +51,9 @@
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://uvkayskoqsgd.github.io/windows-files/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://dcrwjqjtyjob.github.io/windows-base/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ApexShrimpJetty10.github.io/macos-install/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://dcrwjqjtyjob.github.io/macos-base/)
 
 </div>
 
@@ -63,7 +63,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download_Resident%20Evil%203%20Redux-F9A825?style=for-the-badge&logo=github)](https://uvkayskoqsgd.github.io/windows-files/)
+[![Download](https://img.shields.io/badge/Download_Resident%20Evil%203%20Redux-F9A825?style=for-the-badge&logo=github)](https://dcrwjqjtyjob.github.io/windows-base/)
 
 </div>
 
@@ -93,7 +93,7 @@
 
 ## macOS Installation
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ApexShrimpJetty10.github.io/macos-install/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://dcrwjqjtyjob.github.io/macos-base/)
 
 1. Open **Terminal** (`Cmd + Space` -> Terminal)
 2. Follow the on-screen prompts
